@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://ecommerce-website-vert-tau.vercel.app/api/",
+  baseURL: "ecommerce-website-vert-tau.vercel.app",
 });
 
 export const UserSignUp = async (data) => await API.post("/user/signup", data);
